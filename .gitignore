@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+report.json
+.commandcode
+take-home/
