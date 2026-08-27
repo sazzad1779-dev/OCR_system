@@ -85,3 +85,20 @@ No online model run was performed in this environment, so I do not claim an obse
 1. Build a review UI so accounting staff can correct and approve queued invoices.
 2. Add encrypted SQLite/PostgreSQL audit storage with model/prompt/version and reconciliation state.
 3. Add production OCR/provider evaluation across a labeled invoice set, including confidence calibration and supplier-master onboarding workflow.
+
+
+
+
+you are a senior software engineer at google with great  knowledge in ai engineering. i have a job assessment on ocr. the instruction is in @take-home/TAKE_HOME.md file and i have researched and made a plane @INVOICE_INTAKE_PLAN.md , i used this to make the implementation of the codebase. then i have done some writing of @SUBMISSION.md file. which important for this assessment because in the instruction they said its important and they make the points distributed for each section , 
+
+### Scoring
+| Area | Points |
+|---|---|
+| Requirements and scoping | 30 |
+| Design and technology choices | 20 |
+| Implementation (does it run, verification of AI output, integration) | 30 |
+| Production considerations (cost, limits, risk) | 10 |
+| Communication (submission document, demo) | 10 |
+
+so your task is to validate the codebase, then the submission.md file so that it should attempt in each area and should be great .
+do you have any query about this or any thing need to clear from me?

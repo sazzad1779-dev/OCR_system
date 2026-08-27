@@ -319,8 +319,8 @@ class Handler(BaseHTTPRequestHandler):
                 },
             )
             return
-        # if not self._authorized():
-        #     return
+        if not self._authorized():
+            return
         if self.path == "/partners":
             self._send(200, {"success": True, "data": {"partners": PARTNERS}, "error": None})
         elif self.path == "/tax-codes":
@@ -339,8 +339,8 @@ class Handler(BaseHTTPRequestHandler):
             self._send_error_code("NOT_FOUND", f"No such endpoint: {self.path}")
 
     def do_POST(self):
-        # if not self._authorized():
-        #     return
+        if not self._authorized():
+            return
         if self.path != "/invoices":
             self._send_error_code("NOT_FOUND", f"No such endpoint: {self.path}")
             return

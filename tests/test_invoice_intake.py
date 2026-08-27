@@ -4,13 +4,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from invoice_intake.domain.calculations import calculate_totals
-from invoice_intake.domain.enums import ProcessingStatus
-from invoice_intake.domain.models import ExtractedInvoice, ExtractedLine, NormalizedInvoice, NormalizedLine
-from invoice_intake.extraction.fixture import FixtureExtractionProvider, fixture_data
-from invoice_intake.infrastructure.documents import DocumentPreprocessorService
-from invoice_intake.pipeline.graph import InvoiceGraph
-from invoice_intake.pipeline.services import InvoiceValidationService, NormalizerService, SupplierMatcherService
+from app.domain.calculations import calculate_totals
+from app.domain.enums import ProcessingStatus
+from app.domain.models import ExtractedInvoice, ExtractedLine, NormalizedInvoice, NormalizedLine
+from app.extraction.fixture import FixtureExtractionProvider, fixture_data
+from app.infrastructure.documents import DocumentPreprocessorService
+from app.pipeline.graph import InvoiceGraph
+from app.pipeline.services import InvoiceValidationService, NormalizerService, SupplierMatcherService
 
 
 class FakeAccounting:

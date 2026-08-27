@@ -64,7 +64,7 @@ accounting_api.py    Supplied mock accounting API
 Start the supplied accounting API in one terminal:
 
 ```bash
-python3 accounting_api.py
+uv run  accounting_api.py
 ```
 
 Run the fixture pipeline in another terminal:
