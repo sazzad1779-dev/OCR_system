@@ -12,8 +12,9 @@ def main():
     parser.add_argument("--invoices-dir", default="take-home/invoices")
     parser.add_argument("--api-url", default=None)
     parser.add_argument("--output", "--report", default="report.json")
-    parser.add_argument("--provider", choices=("fixture", "litellm"), default=None)
+    parser.add_argument("--provider", choices=("fixture", "litellm", "gemini"), default=None)
     parser.add_argument("--model", default=None)
+    parser.add_argument("--max-tokens", type=int, default=None)
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
     settings = Settings.from_env()
@@ -23,6 +24,8 @@ def main():
         settings = settings.__class__(**{**settings.__dict__, "provider": args.provider})
     if args.model:
         settings = settings.__class__(**{**settings.__dict__, "model": args.model})
+    if args.max_tokens:
+        settings = settings.__class__(**{**settings.__dict__, "llm_max_tokens": args.max_tokens})
     accounting = AccountingHttpClient(settings.accounting_url, settings.accounting_api_key)
     from app.extraction.fixture import fixture_data
     container = ApplicationContainer(settings, fixture_data(), accounting)
